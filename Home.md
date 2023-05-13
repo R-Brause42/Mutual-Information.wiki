@@ -14,7 +14,7 @@ The Mutual Information Analysis Tool</FONT></B></H2>
 FACE="Arial, Helvetica"> x</FONT></I><SUB><I><FONT FACE="Arial, Helvetica">i</FONT></I></SUB><FONT FACE="Arial, Helvetica">
 (features) and an output variable </FONT><I><FONT FACE="Arial, Helvetica">y</FONT></I><FONT FACE="Arial, Helvetica">
 time series.</FONT></P>
-<P ALIGN="CENTER"><IMG SRC="images/modell.jpg" WIDTH="481" HEIGHT="143" ALIGN="BOTTOM" BORDER="0" HSPACE="5" VSPACE="5"></P>
+<P ALIGN="CENTER"><IMG SRC="https://uni.r-brause.de/software/MI2/images/modell.jpg" WIDTH="481" HEIGHT="143" ALIGN="BOTTOM" BORDER="0" HSPACE="5" VSPACE="5"></P>
 <P><FONT FACE="Arial, Helvetica">For linear relations (e.g. by a linear mixing matrix) the mutual information serves
 as a mean to unmix the independent sources, see <A HREF="http://en.wikipedia.org/wiki/Blind_signal_separation">blind source separation</A>. Here, we have another
 question: Before analyzing the relations, what are the most important, essential features for predicting the output?
